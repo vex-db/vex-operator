@@ -1,0 +1,16 @@
+# Binaries & build tools
+bin/
+*.exe
+*.so
+*.dylib
+*.test
+*.out
+cover.out
+Dockerfile.cross
+# Go
+go.work
+vendor/
+# Editors / OS
+.idea/
+*.sw?
+.DS_Store

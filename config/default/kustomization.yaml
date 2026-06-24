@@ -1,0 +1,14 @@
+namespace: vex-operator-system
+
+namePrefix: vex-operator-
+
+resources:
+- namespace.yaml
+- ../crd
+- ../rbac
+- ../manager
+
+labels:
+- pairs:
+    app.kubernetes.io/name: vex-operator
+    app.kubernetes.io/managed-by: kustomize

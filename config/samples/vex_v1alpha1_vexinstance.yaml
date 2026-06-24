@@ -1,0 +1,24 @@
+apiVersion: vex.dev/v1alpha1
+kind: VexInstance
+metadata:
+  name: cache
+spec:
+  image: ghcr.io/pratyush-sngh/vex:latest
+  replicas: 1
+  port: 6380
+  metricsPort: 9090
+  resources:
+    requests:
+      cpu: 250m
+      memory: 256Mi
+    limits:
+      cpu: "1"
+      memory: 1Gi
+  config:
+    maxMemory: 512mb
+    evictionPolicy: allkeys-lru
+    workers: 4
+    maxClients: 10000
+    logLevel: info
+  storage:
+    size: 10Gi
